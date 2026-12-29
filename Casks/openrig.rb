@@ -1,6 +1,6 @@
 cask "openrig" do
-  version "1.0.3"
-  sha256 "43a1c43b0850ea9c40256af4079fe0b0230354efdc8e0ff4da5b00d6eaeba283"
+  version "1.1.0"
+  sha256 "cce0a7f5beee3e1cfcc9d8cfc978c4753e059af1311737b176504cbeb4f1b377"
 
   url "https://github.com/naveenkash/openrig/releases/download/v#{version}/OpenRig-#{version}-macOS.pkg"
   name "OpenRig"
